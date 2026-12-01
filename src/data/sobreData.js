@@ -38,7 +38,7 @@ export const NASCIMENTO = { ano: 1990, mes: 12, dia: 21 };
 // Mesmos números do "lattes" (lattesData.js, gerado do XML do Lattes). Ficam
 // fixos aqui para o sobre não baixar os ~90 kB do lattes: atualize junto.
 export const TCCS_ORIENTADOS = 40;
-export const BANCAS = 75;
+export const BANCAS = 92;
 
 // Agência Experimental de Software
 export const AES = { times: 7, pessoas: 35 };
