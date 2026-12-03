@@ -13,6 +13,9 @@ const ProjectCard = ({ project }) => {
   // capa até a pessoa clicar em play.
   // Se o vídeo não carregar, o card volta para a imagem.
   const [videoFalhou, setVideoFalhou] = useState(false);
+  // A capa fica alinhada à esquerda (para mostrar o logo); depois do primeiro
+  // play, o vídeo fica centralizado.
+  const [videoTocou, setVideoTocou] = useState(false);
 
   // A imagem e as alternativas, em ordem. Se todas falharem, o card mostra um
   // quadro com o nome do projeto no lugar do ícone de imagem quebrada.
@@ -42,11 +45,12 @@ const ProjectCard = ({ project }) => {
           <video
             src={video}
             poster={gif}
-            className="project-video"
+            className={videoTocou ? "project-video tocando" : "project-video"}
             aria-label={`Project ${title}`}
             playsInline
             controls
             preload="metadata"
+            onPlay={() => setVideoTocou(true)}
             onError={() => setVideoFalhou(true)}
           />
         ) : falhou ? (

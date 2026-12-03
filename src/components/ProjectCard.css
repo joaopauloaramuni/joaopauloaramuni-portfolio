@@ -44,6 +44,11 @@
   object-position: left center; /* mantém o menu e o logo da capa visíveis */
 }
 
+/* Depois do play, o vídeo fica centralizado na caixa */
+.project-video.tocando {
+  object-position: center;
+}
+
 /* Entre uma tentativa e outra, a imagem que falhou fica escondida (sem o
    ícone de imagem quebrada e o texto alternativo) */
 .project-gif.esperando {
