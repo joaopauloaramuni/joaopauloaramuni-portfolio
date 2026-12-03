@@ -8,7 +8,11 @@ import "./ProjectCard.css";
 const ESPERAS = [2000, 6000];
 
 const ProjectCard = ({ project }) => {
-  const { title, description, gif, gifFallbacks = [], repoLink, technologies } = project;
+  const { title, description, gif, gifFallbacks = [], video, repoLink, technologies } = project;
+  // Projetos com vídeo mostram o vídeo no lugar da imagem, com a imagem como
+  // capa até a pessoa clicar em play.
+  // Se o vídeo não carregar, o card volta para a imagem.
+  const [videoFalhou, setVideoFalhou] = useState(false);
 
   // A imagem e as alternativas, em ordem. Se todas falharem, o card mostra um
   // quadro com o nome do projeto no lugar do ícone de imagem quebrada.
@@ -33,8 +37,19 @@ const ProjectCard = ({ project }) => {
 
   return (
     <div className="card-container">
-      <div className="gif-container">
-        {falhou ? (
+      <div className={video && !videoFalhou ? "gif-container video-container" : "gif-container"}>
+        {video && !videoFalhou ? (
+          <video
+            src={video}
+            poster={gif}
+            className="project-video"
+            aria-label={`Project ${title}`}
+            playsInline
+            controls
+            preload="metadata"
+            onError={() => setVideoFalhou(true)}
+          />
+        ) : falhou ? (
           <div className="project-gif-placeholder" role="img" aria-label={`Project ${title}`}>
             <FiGithub aria-hidden="true" />
             <span>{title}</span>

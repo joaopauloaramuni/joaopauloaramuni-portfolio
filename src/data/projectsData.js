@@ -171,4 +171,13 @@ export const projectsData = [
     repoLink: "https://jdsdev.rhapido.app/",
     technologies: ["JavaScript", "React", "Next", "SpringBoot"],
   },
+  {
+    id: 22,
+    titleId: "libels_proj_title",
+    descriptionId: "libels_proj_desc",
+    gif: "/projetos/libels-poster.jpg",
+    video: "/projetos/libels.mp4",
+    repoLink: "https://app.libelspatrimonio.com.br/painel",
+    technologies: ["React", "Node", "PostgreSQL", "Docker", "SaaS"],
+  },
 ];

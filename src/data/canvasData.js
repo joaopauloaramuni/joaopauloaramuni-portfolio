@@ -1,4 +1,4 @@
-// Gerado por "npm run canvas" (scripts/canvas.mjs) em 2026-12-01.
+// Gerado por "npm run canvas" (scripts/canvas.mjs) em 2026-12-03.
 // Não edite à mão: rode o script de novo. Ajustes de cursos ficam em
 // src/data/canvasCursos.js.
 //
@@ -12,8 +12,8 @@ export const canvasInfo = {
   semestre: "2026-2",
   inicio: "2026-08-03",
   fim: "2026-12-22",
-  geradoEm: "2026-12-01T14:51-03:00",
-  alunos: 322,
+  geradoEm: "2026-12-03T16:01-03:00",
+  alunos: 321,
 };
 
 export const cursos = [
@@ -29,7 +29,7 @@ export const cursos = [
     sga: "8148.1.01",
     curso: "ES",
     alunos: 14,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "290578",
@@ -43,7 +43,7 @@ export const cursos = [
     sga: "8148.1.02",
     curso: "ES",
     alunos: 24,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "292796",
@@ -57,7 +57,7 @@ export const cursos = [
     sga: "8218.1.01",
     curso: "ES",
     alunos: 18,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "292797",
@@ -71,7 +71,7 @@ export const cursos = [
     sga: "8218.1.02",
     curso: "ES",
     alunos: 21,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "290646",
@@ -85,7 +85,7 @@ export const cursos = [
     sga: "8218.1.03",
     curso: "ES",
     alunos: 13,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "291440",
@@ -99,7 +99,7 @@ export const cursos = [
     sga: "6162.1.01",
     curso: "CC",
     alunos: 22,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "289123",
@@ -112,7 +112,7 @@ export const cursos = [
     sga: "6288.1.01",
     curso: "CC",
     alunos: 14,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "291775",
@@ -125,7 +125,7 @@ export const cursos = [
     sga: "6288.1.00",
     curso: "CC",
     alunos: 14,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "292128",
@@ -138,7 +138,7 @@ export const cursos = [
     sga: "6904.1.00",
     curso: "ES",
     alunos: 46,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "292394",
@@ -152,7 +152,7 @@ export const cursos = [
     sga: "7546.1.02",
     curso: "ES",
     alunos: 9,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "292406",
@@ -166,7 +166,7 @@ export const cursos = [
     sga: "7555.1.01",
     curso: "ES",
     alunos: 22,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "290129",
@@ -180,7 +180,7 @@ export const cursos = [
     sga: "7555.1.02",
     curso: "ES",
     alunos: 22,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "287597",
@@ -194,7 +194,7 @@ export const cursos = [
     sga: "4347.1.03",
     curso: "CC",
     alunos: 11,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "286959",
@@ -207,7 +207,7 @@ export const cursos = [
     sga: "4354.1.03",
     curso: "CC",
     alunos: 11,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "286958",
@@ -219,8 +219,8 @@ export const cursos = [
     turno: "manha",
     sga: "4354.1.00",
     curso: "CC",
-    alunos: 50,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    alunos: 49,
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
   {
     id: "283169",
@@ -233,7 +233,7 @@ export const cursos = [
     sga: "0492.1.00",
     curso: "ES",
     alunos: 47,
-    atualizadoEm: "2026-12-01T14:51-03:00",
+    atualizadoEm: "2026-12-03T16:01-03:00",
   },
 ];
 
@@ -371,7 +371,7 @@ export const tarefas = [
     pontos: 1,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 38, atrasadas: 0, faltando: 12, dispensados: 0, corrigidas: 38, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 38, atrasadas: 0, faltando: 11, dispensados: 0, corrigidas: 38, aCorrigir: 0 },
   },
   {
     id: "1408532",
@@ -383,7 +383,7 @@ export const tarefas = [
     pontos: 2,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 38, atrasadas: 0, faltando: 12, dispensados: 0, corrigidas: 38, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 38, atrasadas: 0, faltando: 11, dispensados: 0, corrigidas: 38, aCorrigir: 0 },
   },
   {
     id: "1418052",
@@ -439,7 +439,7 @@ export const tarefas = [
     fecha: "2026-08-30T23:59-03:00",
     pontos: 2,
     tipo: "quiz",
-    entregas: { alunos: 50, noPrazo: 38, atrasadas: 0, faltando: 12, dispensados: 0, corrigidas: 38, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 37, atrasadas: 0, faltando: 12, dispensados: 0, corrigidas: 37, aCorrigir: 0 },
   },
   {
     id: "1408511",
@@ -450,7 +450,7 @@ export const tarefas = [
     fecha: "2026-08-30T23:59-03:00",
     pontos: 2,
     tipo: "quiz",
-    entregas: { alunos: 50, noPrazo: 35, atrasadas: 0, faltando: 15, dispensados: 0, corrigidas: 35, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 34, atrasadas: 0, faltando: 15, dispensados: 0, corrigidas: 34, aCorrigir: 0 },
   },
   {
     id: "1408510",
@@ -461,7 +461,7 @@ export const tarefas = [
     fecha: "2026-08-30T23:59-03:00",
     pontos: 1,
     tipo: "quiz",
-    entregas: { alunos: 50, noPrazo: 41, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 41, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 40, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 40, aCorrigir: 0 },
   },
   {
     id: "1408520",
@@ -473,7 +473,7 @@ export const tarefas = [
     pontos: 2,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 44, atrasadas: 0, faltando: 6, dispensados: 0, corrigidas: 44, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 44, atrasadas: 0, faltando: 5, dispensados: 0, corrigidas: 44, aCorrigir: 0 },
   },
   {
     id: "1418065",
@@ -532,7 +532,7 @@ export const tarefas = [
     pontos: 1,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 48, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 47, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 47, aCorrigir: 0 },
   },
   {
     id: "1408525",
@@ -544,7 +544,7 @@ export const tarefas = [
     pontos: 1,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 45, atrasadas: 0, faltando: 5, dispensados: 0, corrigidas: 45, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 45, atrasadas: 0, faltando: 4, dispensados: 0, corrigidas: 45, aCorrigir: 0 },
   },
   {
     id: "1418054",
@@ -692,7 +692,7 @@ export const tarefas = [
     pontos: 5,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 49, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 49, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1408530",
@@ -704,7 +704,7 @@ export const tarefas = [
     pontos: 5,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 49, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 49, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1408531",
@@ -716,7 +716,7 @@ export const tarefas = [
     pontos: 0,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 43, atrasadas: 0, faltando: 7, dispensados: 0, corrigidas: 43, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 42, atrasadas: 0, faltando: 7, dispensados: 0, corrigidas: 42, aCorrigir: 0 },
   },
   {
     id: "1418063",
@@ -862,7 +862,7 @@ export const tarefas = [
     pontos: 5,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 49, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 49, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1408526",
@@ -874,7 +874,7 @@ export const tarefas = [
     pontos: 1,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 49, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 49, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1408527",
@@ -885,7 +885,7 @@ export const tarefas = [
     fecha: "2026-09-24T23:59-03:00",
     pontos: 1,
     tipo: "online",
-    entregas: { alunos: 50, noPrazo: 45, atrasadas: 0, faltando: 5, dispensados: 0, corrigidas: 45, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 44, atrasadas: 0, faltando: 5, dispensados: 0, corrigidas: 44, aCorrigir: 0 },
   },
   {
     id: "1434656",
@@ -908,7 +908,7 @@ export const tarefas = [
     pontos: 1,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 49, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 49, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1434339",
@@ -964,7 +964,7 @@ export const tarefas = [
     pontos: 2,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 49, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 49, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1408518",
@@ -975,7 +975,7 @@ export const tarefas = [
     fecha: "2026-10-21T23:59-03:00",
     pontos: 15,
     tipo: "online",
-    entregas: { alunos: 50, noPrazo: 48, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 47, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 47, aCorrigir: 0 },
   },
   {
     id: "1434348",
@@ -1142,7 +1142,7 @@ export const tarefas = [
     fecha: "2026-10-18T23:59-03:00",
     pontos: 1,
     tipo: "online",
-    entregas: { alunos: 50, noPrazo: 42, atrasadas: 0, faltando: 8, dispensados: 0, corrigidas: 42, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 42, atrasadas: 0, faltando: 7, dispensados: 0, corrigidas: 42, aCorrigir: 0 },
   },
   {
     id: "1408529",
@@ -1154,7 +1154,7 @@ export const tarefas = [
     pontos: 1,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 49, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 49, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1434431",
@@ -1297,7 +1297,7 @@ export const tarefas = [
     fecha: "2026-11-01T23:59-03:00",
     pontos: 15,
     tipo: "online",
-    entregas: { alunos: 50, noPrazo: 47, atrasadas: 0, faltando: 3, dispensados: 0, corrigidas: 47, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 47, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 47, aCorrigir: 0 },
   },
   {
     id: "1434349",
@@ -1764,16 +1764,37 @@ export const tarefas = [
     entregas: { alunos: 22, noPrazo: 14, atrasadas: 0, faltando: 8, dispensados: 0, corrigidas: 14, aCorrigir: 0 },
   },
   {
+    id: "1415354",
+    curso: "292128",
+    nome: "Sprint 6 - Avaliação Final [Apresentação]",
+    url: "https://pucminas.instructure.com/courses/292128/assignments/1415354",
+    prazo: "2026-12-01T19:00-03:00",
+    pontos: 14,
+    tipo: "online",
+    grupo: true,
+    entregas: { alunos: 46, noPrazo: 0, atrasadas: 24, faltando: 22, dispensados: 0, corrigidas: 0, aCorrigir: 24 },
+  },
+  {
+    id: "1415356",
+    curso: "292128",
+    nome: "Sprint 6 - Avaliação Final [Video]",
+    url: "https://pucminas.instructure.com/courses/292128/assignments/1415356",
+    prazo: "2026-12-01T19:00-03:00",
+    pontos: 8,
+    tipo: "online",
+    grupo: true,
+    entregas: { alunos: 46, noPrazo: 0, atrasadas: 29, faltando: 17, dispensados: 0, corrigidas: 0, aCorrigir: 29 },
+  },
+  {
     id: "1434388",
     curso: "292796",
     nome: "ATIVIDADE 04",
     url: "https://pucminas.instructure.com/courses/292796/assignments/1434388",
     prazo: "2026-12-01T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-01T23:59-03:00",
     pontos: 2.5,
     tipo: "online",
-    entregas: { alunos: 18, noPrazo: 4, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 1, aCorrigir: 3 },
+    entregas: { alunos: 18, noPrazo: 12, atrasadas: 0, faltando: 6, dispensados: 0, corrigidas: 12, aCorrigir: 0 },
   },
   {
     id: "1434422",
@@ -1781,11 +1802,10 @@ export const tarefas = [
     nome: "ATIVIDADE 04",
     url: "https://pucminas.instructure.com/courses/290646/assignments/1434422",
     prazo: "2026-12-01T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-01T23:59-03:00",
     pontos: 2.5,
     tipo: "online",
-    entregas: { alunos: 13, noPrazo: 3, atrasadas: 0, faltando: 10, dispensados: 0, corrigidas: 0, aCorrigir: 3 },
+    entregas: { alunos: 13, noPrazo: 7, atrasadas: 0, faltando: 6, dispensados: 0, corrigidas: 7, aCorrigir: 0 },
   },
   {
     id: "1434667",
@@ -1793,11 +1813,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/291440/assignments/1434667",
     prazo: "2026-12-01T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-01T23:59-03:00",
     pontos: 15,
     tipo: "online",
-    entregas: { alunos: 22, noPrazo: 11, atrasadas: 0, faltando: 11, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
+    entregas: { alunos: 22, noPrazo: 21, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 21, aCorrigir: 0 },
   },
   {
     id: "1415355",
@@ -1806,9 +1825,9 @@ export const tarefas = [
     url: "https://pucminas.instructure.com/courses/292128/assignments/1415355",
     prazo: "2026-12-01T23:59-03:00",
     pontos: 40,
-    tipo: "sem_entrega",
+    tipo: "online",
     grupo: true,
-    entregas: null,
+    entregas: { alunos: 46, noPrazo: 41, atrasadas: 5, faltando: 0, dispensados: 0, corrigidas: 0, aCorrigir: 46 },
   },
   {
     id: "1434435",
@@ -1816,11 +1835,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/292394/assignments/1434435",
     prazo: "2026-12-02T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-02T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 0, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 9, noPrazo: 3, atrasadas: 0, faltando: 6, dispensados: 0, corrigidas: 3, aCorrigir: 0 },
   },
   {
     id: "1434451",
@@ -1828,11 +1846,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/290129/assignments/1434451",
     prazo: "2026-12-02T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-02T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 22, noPrazo: 3, atrasadas: 0, faltando: 19, dispensados: 0, corrigidas: 0, aCorrigir: 3 },
+    entregas: { alunos: 22, noPrazo: 12, atrasadas: 0, faltando: 10, dispensados: 0, corrigidas: 12, aCorrigir: 0 },
   },
   {
     id: "1434358",
@@ -1844,7 +1861,7 @@ export const tarefas = [
     fecha: "2026-12-03T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 24, noPrazo: 2, atrasadas: 0, faltando: 22, dispensados: 0, corrigidas: 0, aCorrigir: 2 },
+    entregas: { alunos: 24, noPrazo: 11, atrasadas: 0, faltando: 13, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
   },
   {
     id: "1434403",
@@ -1856,7 +1873,7 @@ export const tarefas = [
     fecha: "2026-12-03T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 21, noPrazo: 1, atrasadas: 0, faltando: 20, dispensados: 0, corrigidas: 0, aCorrigir: 1 },
+    entregas: { alunos: 21, noPrazo: 3, atrasadas: 0, faltando: 18, dispensados: 0, corrigidas: 0, aCorrigir: 3 },
   },
   {
     id: "1408514",
@@ -1868,7 +1885,7 @@ export const tarefas = [
     pontos: 10,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 0, atrasadas: 0, faltando: 50, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 11, atrasadas: 0, faltando: 38, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
   },
   {
     id: "1408515",
@@ -1880,7 +1897,7 @@ export const tarefas = [
     pontos: 5,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 0, atrasadas: 0, faltando: 50, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 11, atrasadas: 0, faltando: 38, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
   },
   {
     id: "1408516",
@@ -1892,7 +1909,7 @@ export const tarefas = [
     pontos: 10,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 0, atrasadas: 0, faltando: 50, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 11, atrasadas: 0, faltando: 38, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
   },
   {
     id: "1408517",
@@ -1904,7 +1921,7 @@ export const tarefas = [
     pontos: 5,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 50, noPrazo: 0, atrasadas: 0, faltando: 50, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 5, atrasadas: 0, faltando: 44, dispensados: 0, corrigidas: 0, aCorrigir: 5 },
   },
   {
     id: "1434671",
@@ -2005,6 +2022,16 @@ export const tarefas = [
     pontos: 25,
     tipo: "online",
     entregas: { alunos: 21, noPrazo: 0, atrasadas: 0, faltando: 21, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1489344",
+    curso: "287597",
+    nome: "Reavaliação - 25 pts",
+    url: "https://pucminas.instructure.com/courses/287597/assignments/1489344",
+    prazo: "2026-12-11T23:59-03:00",
+    pontos: 25,
+    tipo: "online",
+    entregas: { alunos: 11, noPrazo: 0, atrasadas: 0, faltando: 11, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
     id: "1486205",
@@ -2404,7 +2431,7 @@ export const tarefas = [
     prazo: null,
     pontos: 0,
     tipo: "quiz",
-    entregas: { alunos: 50, noPrazo: 0, atrasadas: 0, faltando: 50, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 0, atrasadas: 0, faltando: 49, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
     id: "1449371",
@@ -2414,7 +2441,7 @@ export const tarefas = [
     prazo: null,
     pontos: 0,
     tipo: "quiz",
-    entregas: { alunos: 50, noPrazo: 0, atrasadas: 0, faltando: 50, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 49, noPrazo: 0, atrasadas: 0, faltando: 49, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
 ];
 

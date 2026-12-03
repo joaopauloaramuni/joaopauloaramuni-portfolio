@@ -2108,6 +2108,10 @@ const resources = {
         jedis_proj_title: "RHapido 2.0 - Jedis Technology and Recruitment",
         jedis_proj_desc:
           "RHapido 2.0 is a recruitment management system that uses artificial intelligence to streamline and make talent acquisition more efficient. Developed with cutting-edge technology, it offers intelligent resume screening, reducing time and costs in the hiring process.",
+
+        libels_proj_title: "LIBELS Patrimônio - Asset Management",
+        libels_proj_desc:
+          "LIBELS Patrimônio is a multi-tenant SaaS platform for asset management and physical inventory for city halls, public agencies and private companies. It covers the full life cycle of each asset — registration, tagging with automatic QR Codes, mobile inventory, transfers with electronically signed custody terms, maintenance, monthly depreciation and disposal — with full audit trail and one-click reports in PDF, Excel and CSV. The Real Estate and Fleet modules extend control to properties and vehicles.",
       },
       recomendacoes: {
         titulo: "Recommendations",
@@ -5069,6 +5073,10 @@ const resources = {
         jedis_proj_title: "RHapido 2.0 - Jedis Tecnologia e Recrutamento",
         jedis_proj_desc:
           "O Rhapido 2.0 é um sistema de gestão de processos seletivos que utiliza inteligência artificial para agilizar e tornar mais eficiente o recrutamento de novos talentos. Desenvolvido com tecnologia de ponta, o sistema oferece uma triagem inteligente de currículos, reduzindo o tempo e o custo do processo seletivo.",
+
+        libels_proj_title: "LIBELS Patrimônio - Gestão Patrimonial",
+        libels_proj_desc:
+          "O LIBELS Patrimônio é uma plataforma SaaS multi-tenant de gestão patrimonial e inventário físico para prefeituras, câmaras, autarquias e empresas privadas. Cobre todo o ciclo de vida do bem — cadastro, tombamento com QR Code automático, inventário pelo celular, movimentações com termo de responsabilidade assinado eletronicamente, manutenção, depreciação mensal e baixa — com auditoria completa e relatórios em PDF, Excel e CSV a um clique. Os módulos Imóveis e Frotas ampliam o controle para o patrimônio imobiliário e os veículos do órgão.",
       },
       recomendacoes: {
         titulo: "Recomendações",
