@@ -1,4 +1,4 @@
-// Gerado por "npm run canvas" (scripts/canvas.mjs) em 2026-12-03.
+// Gerado por "npm run canvas" (scripts/canvas.mjs) em 2026-12-06.
 // Não edite à mão: rode o script de novo. Ajustes de cursos ficam em
 // src/data/canvasCursos.js.
 //
@@ -12,8 +12,8 @@ export const canvasInfo = {
   semestre: "2026-2",
   inicio: "2026-08-03",
   fim: "2026-12-22",
-  geradoEm: "2026-12-03T16:01-03:00",
-  alunos: 321,
+  geradoEm: "2026-12-06T11:36-03:00",
+  alunos: 320,
 };
 
 export const cursos = [
@@ -29,7 +29,7 @@ export const cursos = [
     sga: "8148.1.01",
     curso: "ES",
     alunos: 14,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "290578",
@@ -43,7 +43,7 @@ export const cursos = [
     sga: "8148.1.02",
     curso: "ES",
     alunos: 24,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "292796",
@@ -57,7 +57,7 @@ export const cursos = [
     sga: "8218.1.01",
     curso: "ES",
     alunos: 18,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "292797",
@@ -71,7 +71,7 @@ export const cursos = [
     sga: "8218.1.02",
     curso: "ES",
     alunos: 21,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "290646",
@@ -85,7 +85,7 @@ export const cursos = [
     sga: "8218.1.03",
     curso: "ES",
     alunos: 13,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "291440",
@@ -99,7 +99,7 @@ export const cursos = [
     sga: "6162.1.01",
     curso: "CC",
     alunos: 22,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "289123",
@@ -112,7 +112,7 @@ export const cursos = [
     sga: "6288.1.01",
     curso: "CC",
     alunos: 14,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "291775",
@@ -125,7 +125,7 @@ export const cursos = [
     sga: "6288.1.00",
     curso: "CC",
     alunos: 14,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "292128",
@@ -138,7 +138,7 @@ export const cursos = [
     sga: "6904.1.00",
     curso: "ES",
     alunos: 46,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "292394",
@@ -151,8 +151,8 @@ export const cursos = [
     turno: "manha",
     sga: "7546.1.02",
     curso: "ES",
-    alunos: 9,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    alunos: 8,
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "292406",
@@ -166,7 +166,7 @@ export const cursos = [
     sga: "7555.1.01",
     curso: "ES",
     alunos: 22,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "290129",
@@ -180,7 +180,7 @@ export const cursos = [
     sga: "7555.1.02",
     curso: "ES",
     alunos: 22,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "287597",
@@ -194,7 +194,7 @@ export const cursos = [
     sga: "4347.1.03",
     curso: "CC",
     alunos: 11,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "286959",
@@ -207,7 +207,7 @@ export const cursos = [
     sga: "4354.1.03",
     curso: "CC",
     alunos: 11,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "286958",
@@ -220,7 +220,7 @@ export const cursos = [
     sga: "4354.1.00",
     curso: "CC",
     alunos: 49,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
   {
     id: "283169",
@@ -233,7 +233,7 @@ export const cursos = [
     sga: "0492.1.00",
     curso: "ES",
     alunos: 47,
-    atualizadoEm: "2026-12-03T16:01-03:00",
+    atualizadoEm: "2026-12-06T11:36-03:00",
   },
 ];
 
@@ -326,7 +326,7 @@ export const tarefas = [
     fecha: "2026-08-26T23:59-03:00",
     pontos: 2.5,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 8, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 8, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 7, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 7, aCorrigir: 0 },
   },
   {
     id: "1430189",
@@ -647,7 +647,7 @@ export const tarefas = [
     fecha: "2026-09-16T23:59-03:00",
     pontos: 2.5,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 7, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 7, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 6, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 6, aCorrigir: 0 },
   },
   {
     id: "1434446",
@@ -817,7 +817,7 @@ export const tarefas = [
     fecha: "2026-09-23T12:30-03:00",
     pontos: 25,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 9, atrasadas: 0, faltando: 0, dispensados: 0, corrigidas: 9, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 8, atrasadas: 0, faltando: 0, dispensados: 0, corrigidas: 8, aCorrigir: 0 },
   },
   {
     id: "1434452",
@@ -1041,7 +1041,7 @@ export const tarefas = [
     fecha: "2026-10-14T23:59-03:00",
     pontos: 15,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 6, atrasadas: 0, faltando: 3, dispensados: 0, corrigidas: 6, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 5, atrasadas: 0, faltando: 3, dispensados: 0, corrigidas: 5, aCorrigir: 0 },
   },
   {
     id: "1434411",
@@ -1165,7 +1165,7 @@ export const tarefas = [
     fecha: "2026-10-21T23:59-03:00",
     pontos: 2.5,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 8, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 8, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 7, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 7, aCorrigir: 0 },
   },
   {
     id: "1434447",
@@ -1231,7 +1231,7 @@ export const tarefas = [
     fecha: "2026-10-28T12:30-03:00",
     pontos: 25,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 7, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 7, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 6, atrasadas: 0, faltando: 2, dispensados: 0, corrigidas: 6, aCorrigir: 0 },
   },
   {
     id: "1434455",
@@ -1374,7 +1374,7 @@ export const tarefas = [
     fecha: "2026-11-04T23:59-03:00",
     pontos: 15,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 8, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 8, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 7, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 7, aCorrigir: 0 },
   },
   {
     id: "1434412",
@@ -1528,7 +1528,7 @@ export const tarefas = [
     fecha: "2026-11-25T23:59-03:00",
     pontos: 2.5,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 4, atrasadas: 0, faltando: 5, dispensados: 0, corrigidas: 4, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 4, atrasadas: 0, faltando: 4, dispensados: 0, corrigidas: 4, aCorrigir: 0 },
   },
   {
     id: "1434448",
@@ -1838,7 +1838,7 @@ export const tarefas = [
     fecha: "2026-12-02T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 3, atrasadas: 0, faltando: 6, dispensados: 0, corrigidas: 3, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 3, atrasadas: 0, faltando: 5, dispensados: 0, corrigidas: 3, aCorrigir: 0 },
   },
   {
     id: "1434451",
@@ -1857,11 +1857,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/290578/assignments/1434358",
     prazo: "2026-12-03T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-03T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 24, noPrazo: 11, atrasadas: 0, faltando: 13, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
+    entregas: { alunos: 24, noPrazo: 19, atrasadas: 0, faltando: 5, dispensados: 0, corrigidas: 19, aCorrigir: 0 },
   },
   {
     id: "1434403",
@@ -1869,11 +1868,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/292797/assignments/1434403",
     prazo: "2026-12-03T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-03T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 21, noPrazo: 3, atrasadas: 0, faltando: 18, dispensados: 0, corrigidas: 0, aCorrigir: 3 },
+    entregas: { alunos: 21, noPrazo: 11, atrasadas: 0, faltando: 10, dispensados: 0, corrigidas: 11, aCorrigir: 0 },
   },
   {
     id: "1408514",
@@ -1885,7 +1883,7 @@ export const tarefas = [
     pontos: 10,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 49, noPrazo: 11, atrasadas: 0, faltando: 38, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 0, aCorrigir: 48 },
   },
   {
     id: "1408515",
@@ -1897,7 +1895,7 @@ export const tarefas = [
     pontos: 5,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 49, noPrazo: 11, atrasadas: 0, faltando: 38, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 48, aCorrigir: 0 },
   },
   {
     id: "1408516",
@@ -1909,7 +1907,7 @@ export const tarefas = [
     pontos: 10,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 49, noPrazo: 11, atrasadas: 0, faltando: 38, dispensados: 0, corrigidas: 0, aCorrigir: 11 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 0, aCorrigir: 48 },
   },
   {
     id: "1408517",
@@ -1921,7 +1919,7 @@ export const tarefas = [
     pontos: 5,
     tipo: "online",
     grupo: true,
-    entregas: { alunos: 49, noPrazo: 5, atrasadas: 0, faltando: 44, dispensados: 0, corrigidas: 0, aCorrigir: 5 },
+    entregas: { alunos: 49, noPrazo: 48, atrasadas: 0, faltando: 1, dispensados: 0, corrigidas: 0, aCorrigir: 48 },
   },
   {
     id: "1434671",
@@ -1929,11 +1927,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/287597/assignments/1434671",
     prazo: "2026-12-04T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-04T23:59-03:00",
     pontos: 15,
     tipo: "online",
-    entregas: { alunos: 11, noPrazo: 0, atrasadas: 0, faltando: 11, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 11, noPrazo: 8, atrasadas: 0, faltando: 3, dispensados: 0, corrigidas: 0, aCorrigir: 8 },
   },
   {
     id: "1434351",
@@ -1945,7 +1942,7 @@ export const tarefas = [
     fecha: "2026-12-07T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 14, noPrazo: 0, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 14, noPrazo: 1, atrasadas: 0, faltando: 13, dispensados: 0, corrigidas: 0, aCorrigir: 1 },
   },
   {
     id: "1434413",
@@ -1957,7 +1954,7 @@ export const tarefas = [
     fecha: "2026-12-07T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 22, noPrazo: 3, atrasadas: 0, faltando: 19, dispensados: 0, corrigidas: 0, aCorrigir: 3 },
+    entregas: { alunos: 22, noPrazo: 4, atrasadas: 0, faltando: 18, dispensados: 0, corrigidas: 0, aCorrigir: 4 },
   },
   {
     id: "1434391",
@@ -1991,7 +1988,7 @@ export const tarefas = [
     prazo: "2026-12-09T23:59-03:00",
     pontos: 25,
     tipo: "online",
-    entregas: { alunos: 9, noPrazo: 0, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 0, atrasadas: 0, faltando: 8, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
     id: "1486200",
@@ -2104,6 +2101,16 @@ export const tarefas = [
     entregas: { alunos: 14, noPrazo: 0, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
+    id: "1496147",
+    curso: "292753",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/292753/assignments/1496147",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 14, noPrazo: 0, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
     id: "1450634",
     curso: "292753",
     nome: "Segurança em Aplicações Web [Avaliação]",
@@ -2128,6 +2135,16 @@ export const tarefas = [
     curso: "290578",
     nome: "Arquitetura e Projeto de APIs [Avaliação]",
     url: "https://pucminas.instructure.com/courses/290578/assignments/1450674",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 24, noPrazo: 0, atrasadas: 0, faltando: 24, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1496148",
+    curso: "290578",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/290578/assignments/1496148",
     prazo: null,
     pontos: 0,
     tipo: "quiz",
@@ -2164,6 +2181,16 @@ export const tarefas = [
     entregas: { alunos: 18, noPrazo: 0, atrasadas: 0, faltando: 18, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
+    id: "1496156",
+    curso: "292796",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/292796/assignments/1496156",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 18, noPrazo: 0, atrasadas: 0, faltando: 18, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
     id: "1450644",
     curso: "292796",
     nome: "Segurança em Aplicações Web [Avaliação]",
@@ -2194,6 +2221,16 @@ export const tarefas = [
     entregas: { alunos: 21, noPrazo: 0, atrasadas: 0, faltando: 21, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
+    id: "1496157",
+    curso: "292797",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/292797/assignments/1496157",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 21, noPrazo: 0, atrasadas: 0, faltando: 21, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
     id: "1450647",
     curso: "292797",
     nome: "Segurança em Aplicações Web [Avaliação]",
@@ -2218,6 +2255,16 @@ export const tarefas = [
     curso: "290646",
     nome: "Arquitetura e Projeto de APIs [Avaliação]",
     url: "https://pucminas.instructure.com/courses/290646/assignments/1450691",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 13, noPrazo: 0, atrasadas: 0, faltando: 13, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1496159",
+    curso: "290646",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/290646/assignments/1496159",
     prazo: null,
     pontos: 0,
     tipo: "quiz",
@@ -2301,7 +2348,7 @@ export const tarefas = [
     prazo: null,
     pontos: 0,
     tipo: "quiz",
-    entregas: { alunos: 9, noPrazo: 0, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 0, atrasadas: 0, faltando: 8, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
     id: "1450197",
@@ -2311,7 +2358,17 @@ export const tarefas = [
     prazo: null,
     pontos: 0,
     tipo: "quiz",
-    entregas: { alunos: 9, noPrazo: 0, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 0, atrasadas: 0, faltando: 8, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1496138",
+    curso: "292394",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/292394/assignments/1496138",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 8, noPrazo: 0, atrasadas: 0, faltando: 8, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
     id: "1450200",
@@ -2321,7 +2378,7 @@ export const tarefas = [
     prazo: null,
     pontos: 0,
     tipo: "quiz",
-    entregas: { alunos: 9, noPrazo: 0, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+    entregas: { alunos: 8, noPrazo: 0, atrasadas: 0, faltando: 8, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
     id: "1458324",
@@ -2338,6 +2395,16 @@ export const tarefas = [
     curso: "292406",
     nome: "Arquitetura e Projeto de APIs [Avaliação]",
     url: "https://pucminas.instructure.com/courses/292406/assignments/1450663",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 22, noPrazo: 0, atrasadas: 0, faltando: 22, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1496140",
+    curso: "292406",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/292406/assignments/1496140",
     prazo: null,
     pontos: 0,
     tipo: "quiz",
@@ -2368,6 +2435,16 @@ export const tarefas = [
     curso: "290129",
     nome: "Arquitetura e Projeto de APIs [Avaliação]",
     url: "https://pucminas.instructure.com/courses/290129/assignments/1450664",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 22, noPrazo: 0, atrasadas: 0, faltando: 22, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1496141",
+    curso: "290129",
+    nome: "Persistência e modelagem de dados em Ambientes NoSQL – Avaliação",
+    url: "https://pucminas.instructure.com/courses/290129/assignments/1496141",
     prazo: null,
     pontos: 0,
     tipo: "quiz",

@@ -48,8 +48,14 @@ export const CIDADES = [
   { id: "veneza", pais: "IT", lat: 45.4408, lon: 12.3155 },
   { id: "florenca", pais: "IT", lat: 43.7696, lon: 11.2558 },
   { id: "pisa", pais: "IT", lat: 43.7228, lon: 10.4017 },
+  { id: "napoles", pais: "IT", lat: 40.8518, lon: 14.2681 },
+  { id: "tirano", pais: "IT", lat: 46.2167, lon: 10.1694 },
   { id: "zurique", pais: "CH", lat: 47.3769, lon: 8.5417 },
   { id: "st_moritz", pais: "CH", lat: 46.4908, lon: 9.8355 },
+  { id: "interlaken", pais: "CH", lat: 46.6863, lon: 7.8632 },
+  { id: "zermatt", pais: "CH", lat: 46.0207, lon: 7.7491 },
+  { id: "lugano", pais: "CH", lat: 46.0037, lon: 8.9511 },
+  { id: "amsterda", pais: "NL", lat: 52.3676, lon: 4.9041 },
   { id: "vaticano", pais: "VA", lat: 41.9029, lon: 12.4534 },
 
   // América do Sul

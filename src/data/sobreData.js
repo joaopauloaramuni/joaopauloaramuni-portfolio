@@ -13,6 +13,7 @@ import {
   KR,
   MO,
   MY,
+  NL,
   SG,
   TH,
   UY,
@@ -541,6 +542,7 @@ export const continentes = [
       { id: "italia", sigla: "IT", Bandeira: IT },
       { id: "vaticano", sigla: "VA", Bandeira: VA },
       { id: "suica", sigla: "CH", Bandeira: CH },
+      { id: "paises_baixos", sigla: "NL", Bandeira: NL },
     ],
   },
   {

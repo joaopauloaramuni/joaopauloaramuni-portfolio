@@ -29,7 +29,7 @@ const saida = path.join(raiz, "src/data/viagensMapa.js");
 const ISO_NUMERICO = {
   AE: "784", AR: "032", BR: "076", CH: "756", CN: "156", DE: "276",
   FR: "250", HK: "344", ID: "360", IT: "380", JP: "392", KR: "410",
-  MO: "446", MY: "458", SG: "702", TH: "764", UY: "858", VA: "336",
+  MO: "446", MY: "458", NL: "528", SG: "702", TH: "764", UY: "858", VA: "336",
 };
 
 const ALFABETO = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
