@@ -8,7 +8,7 @@ import "./ProjectCard.css";
 const ESPERAS = [2000, 6000];
 
 const ProjectCard = ({ project }) => {
-  const { title, description, gif, gifFallbacks = [], video, repoLink, technologies } = project;
+  const { title, description, gif, gifFallbacks = [], video, posterPosition, repoLink, technologies } = project;
   // Projetos com vídeo mostram o vídeo no lugar da imagem, com a imagem como
   // capa até a pessoa clicar em play.
   // Se o vídeo não carregar, o card volta para a imagem.
@@ -46,6 +46,8 @@ const ProjectCard = ({ project }) => {
             src={video}
             poster={gif}
             className={videoTocou ? "project-video tocando" : "project-video"}
+            // Alguns projetos pedem outro alinhamento para a capa (padrão: esquerda)
+            style={!videoTocou && posterPosition ? { objectPosition: posterPosition } : undefined}
             aria-label={`Project ${title}`}
             playsInline
             controls

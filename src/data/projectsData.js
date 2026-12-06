@@ -143,7 +143,11 @@ export const projectsData = [
     id: 18,
     titleId: "aes_proj7_title",
     descriptionId: "aes_proj7_desc",
-    gif: "/projetos/ajudaai.jpeg",
+    gif: "/projetos/ajudaai-poster.jpg",
+    gifFallbacks: ["/projetos/ajudaai.jpeg"],
+    video: "/projetos/ajudaai.mp4",
+    // O celular fica no meio da capa; alinhada à esquerda, ele seria cortado
+    posterPosition: "center",
     repoLink: "https://icei.pucminas.br/",
     technologies: ["Dart", "Java", "Flutter"],
   },
