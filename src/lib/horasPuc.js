@@ -35,21 +35,24 @@ const msDe = (iso) => Date.parse(`${iso}T00:00:00Z`);
 export const MINUTOS_ENCERRADOS =
   h(358, 20) + h(333, 20) + h(481, 40) + h(493, 20) + h(496, 40); // 2163h20
 
-// Semestres somados dia a dia, de "inicio" a "fim" (aulas e oficinas).
-// "chave" é a mesma de AULAS_POR_SEMESTRE; o término mostrado na página
-// vem do calendário da PUC.
-//   2026/2: 20 semanas a partir de 3/8, até 20/12 (término no calendário: 22/12)
-//   2027/1: de 11/2 a 14/7, o semestre letivo inteiro do calendário
+// Semestres somados dia a dia. As aulas contam de "inicio" a "fim"; as
+// oficinas contam só nas "semanas" semanas a partir de "inicio" (20 por
+// semestre, uma oficina de cada por semana). "chave" é a mesma de
+// AULAS_POR_SEMESTRE; o término mostrado na página vem do calendário da PUC.
+//   2026/2: aulas de 3/8 a 22/12 (término no calendário); oficinas nas
+//           20 semanas de 3/8 a 20/12
+//   2027/1: aulas de 11/2 a 14/7, o semestre letivo inteiro do calendário;
+//           oficinas nas 20 semanas de 11/2 a 1º/7
 export const SEMESTRES_CONTADOS = [
-  { chave: "2026/2", inicio: "2026-08-03", fim: "2026-12-20" },
-  { chave: "2027/1", inicio: "2027-02-11", fim: "2027-07-14" },
+  { chave: "2026/2", inicio: "2026-08-03", fim: "2026-12-22", semanas: 20 },
+  { chave: "2027/1", inicio: "2027-02-11", fim: "2027-07-14", semanas: 20 },
 ];
 
 // Fora da conta
 const IGNORADAS = new Set(["tcc2", "aes", "aeds1"]);
 
 // Oficinas: quanto vale cada uma por semana. Não seguem o calendário de
-// feriados (contam todas as semanas).
+// feriados: contam toda semana, mas só nas "semanas" do semestre.
 const OFICINAS = { spring: h(2), devlabs: h(2), oficina_diw: h(1, 40) };
 
 const itensDe = (aulas = []) =>
@@ -68,27 +71,32 @@ const SEMESTRES_DA_CONTA = SEMESTRES_CONTADOS.map((s) => {
     ...s,
     inicioMs: msDe(s.inicio),
     fimMs: msDe(s.fim),
+    // Último dia em que as oficinas contam (fim da última das "semanas")
+    fimOficinasMs: Math.min(msDe(s.inicio) + (s.semanas * 7 - 1) * DIA_MS, msDe(s.fim)),
     ultimoDia: calendario?.fim ?? s.fim,
     itens: itensDe(AULAS_POR_SEMESTRE[s.chave]),
   };
 });
 
 // Minutos dados numa data até "ateMinuto" do dia (1440 = o dia inteiro)
-function minutosNaData(itens, diaMs, ateMinuto) {
+// ("comOficinas" = falso depois das semanas de oficina do semestre)
+function minutosNaData(itens, diaMs, ateMinuto, comOficinas) {
   const diaSemana = new Date(diaMs).getUTCDay();
   const feriado = Boolean(diaEspecialEm(isoDoDia(diaMs)));
   return itens.reduce((total, item) => {
-    if (item.dia !== diaSemana || (feriado && !item.oficina)) return total;
+    if (item.dia !== diaSemana) return total;
+    if (item.oficina ? !comOficinas : feriado) return total;
     const feito = Math.min(Math.max((ateMinuto - item.inicio) / (item.fim - item.inicio), 0), 1);
     return total + item.vale * feito;
   }, 0);
 }
 
 // Minutos de um semestre dados até "agora" (agoraEmBH)
-function minutosDoSemestre({ inicioMs, fimMs, itens }, agora) {
+function minutosDoSemestre({ inicioMs, fimMs, fimOficinasMs, itens }, agora) {
   let total = 0;
   for (let diaMs = inicioMs; diaMs <= Math.min(agora.diaMs, fimMs); diaMs += DIA_MS) {
-    total += minutosNaData(itens, diaMs, diaMs < agora.diaMs ? 1440 : agora.minutos);
+    const ateMinuto = diaMs < agora.diaMs ? 1440 : agora.minutos;
+    total += minutosNaData(itens, diaMs, ateMinuto, diaMs <= fimOficinasMs);
   }
   return total;
 }

@@ -15,7 +15,7 @@
 //   ferias           férias coletivas do corpo docente
 // chave: nome no i18n (cal.feriados.<chave>)
 // Ficaram de fora os feriados só de Poços de Caldas (13/5 e 6/11) e do
-// Serro (6/7), que não valem para BH.
+// Serro (6/7 em 2026, 5/7 em 2027), que não valem para BH.
 
 export const CALENDARIOS_PUC = {
   2026: {
