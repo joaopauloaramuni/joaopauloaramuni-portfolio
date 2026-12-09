@@ -1776,21 +1776,25 @@ Tudo é calculado no horário de Brasília (`FUSO_HORARIO = "America/Sao_Paulo"`
 
 ### 2️⃣ Cadastrando as aulas
 
-As aulas ficam na lista `AULAS` de `src/data/horarioData.js`, uma entrada por aula:
+As aulas ficam em `AULAS_POR_SEMESTRE`, no `src/data/horarioData.js`: uma lista por semestre, com a chave `"AAAA/S"` (`"2026/2"`, `"2027/1"`), e uma entrada por aula:
 
 ```javascript
-{
-  dia: 2,                     // 1 = segunda ... 5 = sexta
-  inicio: "20:50",
-  fim: "22:30",
-  campus: "coreu",            // coreu | lourdes | oficinas | teams
-  disciplina: "diaw",         // chave de DISCIPLINAS (sigla) e do i18n (nome)
-  turma: "G3",                // opcional
-  curso: "CC",                // opcional: mostra a etiqueta CC
-  codigo: "8218.1.03",        // opcional: código da turma no SGA
-  local: { predio: 34, andar: 1, espaco: "Laboratório de Informática 08", sala: "114" },
-}
+"2026/2": [
+  {
+    dia: 2,                     // 1 = segunda ... 5 = sexta
+    inicio: "20:50",
+    fim: "22:30",
+    campus: "coreu",            // coreu | lourdes | oficinas | teams
+    disciplina: "diaw",         // chave de DISCIPLINAS (sigla) e do i18n (nome)
+    turma: "G3",                // opcional
+    curso: "CC",                // opcional: mostra a etiqueta CC
+    codigo: "8218.1.03",        // opcional: código da turma no SGA
+    local: { predio: 34, andar: 1, espaco: "Laboratório de Informática 08", sala: "114" },
+  },
+],
 ```
+
+O site escolhe a grade pela data, com os semestres letivos do `calendarioPuc.js`: até o último dia de um semestre vale a grade dele, e nas férias o `cal --semana`, a próxima aula e o status já mostram a do semestre seguinte. Por isso, para um semestre novo basta acrescentar a lista dele, sem apagar a do semestre que ainda está em andamento. A lista de turmas embaixo da grade mostra de qual semestre ela é (`Turmas e salas · 2027/1`).
 
 O `local` aceita `edificio` (as aulas da Lourdes usam o atalho `...FERNANDA`, que preenche `predio: 4` e `edificio: "Ed. Fernanda"`) e, para reuniões online, `{ online: "Teams" }`. Sem `local`, a aula aparece com "—" na coluna. Os horários da grade são montados a partir das próprias aulas, então um horário novo (como 15:00) vira uma linha nova automaticamente.
 
@@ -1809,7 +1813,7 @@ Os dias sem aula vêm do [Calendário Acadêmico da PUC Minas](https://www.pucmi
 
 Os semestres letivos (`semestres`) definem em quais dias as aulas contam e alimentam a linha `semestre` do `cal` ("2º · semana 9 · termina em 22 de dez."). Usei o calendário dos veteranos de 20 semanas, que termina em 10/7 e 22/12; as datas de 18 semanas estão comentadas no arquivo. Quando dois tipos caem no mesmo dia (o Natal dentro do recesso), vale o feriado.
 
-Para um ano novo, copie o bloco de 2026 em `calendarioPuc.js` e preencha com o PDF do ano. Enquanto o ano não estiver cadastrado, o `cal` mostra os feriados nacionais e de BH calculados em `src/data/feriados.js` (os móveis saem da data da Páscoa), mas não marca aulas, porque não há como saber quando o semestre começa. A linha `semestre` avisa que o calendário ainda não foi cadastrado.
+Para um ano novo, copie o bloco do último ano em `calendarioPuc.js` (2027 já está cadastrado) e preencha com o PDF do ano. Enquanto o ano não estiver cadastrado, o `cal` mostra os feriados nacionais e de BH calculados em `src/data/feriados.js` (os móveis saem da data da Páscoa), mas não marca aulas, porque não há como saber quando o semestre começa. A linha `semestre` avisa que o calendário ainda não foi cadastrado.
 
 ### 🧪 Testando localmente
 

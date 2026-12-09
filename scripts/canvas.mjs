@@ -52,7 +52,9 @@ const ENV_LOCAL = resolve(ROOT, ".env.local");
 
 const importar = (caminho) => import(pathToFileURL(resolve(ROOT, caminho)).href);
 const { CANVAS_URL, CURSOS, INCLUIR, IGNORAR } = await importar("src/data/canvasCursos.js");
-const { AULAS, CAMPI, DISCIPLINAS } = await importar("src/data/horarioData.js");
+const { AULAS_POR_SEMESTRE, CAMPI, DISCIPLINAS } = await importar("src/data/horarioData.js");
+// Aulas de todos os semestres cadastrados (só para achar códigos do SGA)
+const AULAS = Object.values(AULAS_POR_SEMESTRE).flat();
 const { CALENDARIOS_PUC } = await importar("src/data/calendarioPuc.js");
 
 const FUSO = "-03:00"; // Brasília, sem horário de verão

@@ -1,28 +1,30 @@
 // Total de horas lecionadas na PUC Minas, para a página "sobre" (funções
 // puras, sem React, fáceis de testar).
 //
-// Os semestres já encerrados entram como um número fechado. O semestre em
-// andamento (2º/2026) é somado dia a dia, a partir do horário do comando
-// "cal" (data/horarioData.js), até o minuto de agora: a aula em andamento
-// conta só a parte já dada.
+// Os semestres anteriores a 2026/2 entram como um número fechado. A partir
+// de 2026/2, cada semestre de SEMESTRES_CONTADOS é somado dia a dia, com a
+// grade dele no comando "cal" (AULAS_POR_SEMESTRE em data/horarioData.js),
+// até o minuto de agora: a aula em andamento conta só a parte já dada. Um
+// semestre que acabou fica com o total cheio; um que não começou conta 0.
 //
 // O que conta:
 //   aulas das disciplinas, 1h40 cada, menos as que caem em feriado ou
 //   recesso (calendário da PUC em data/feriados.js);
 //   oficinas de Spring Boot (2h), DevLabs (2h) e DIW para CC (1h40) por
-//   semana, nas 20 semanas.
+//   semana, em todas as semanas do semestre.
 // O que não conta: orientação de TCC (sem orientandos em 2026/2), reuniões
 // da AES e aulões de AEDS I.
 //
-// Para um semestre novo: some o total do semestre que fechou em
-// MINUTOS_ENCERRADOS e atualize SEMESTRE_ATUAL e horarioData.js.
+// Para um semestre novo: acrescente a grade dele em horarioData.js e uma
+// linha em SEMESTRES_CONTADOS (nada precisa ser apagado).
 
-import { AULAS } from "../data/horarioData";
-import { diaEspecialEm } from "../data/feriados";
-import { agoraEmBH, isoDoDia, minutosDe } from "./horario";
+import { AULAS_POR_SEMESTRE } from "../data/horarioData";
+import { diaEspecialEm, SEMESTRES } from "../data/feriados";
+import { agoraEmBH, chaveDoSemestre, isoDoDia, minutosDe } from "./horario";
 
 const DIA_MS = 24 * 60 * 60 * 1000;
 const h = (horas, minutos = 0) => horas * 60 + minutos;
+const msDe = (iso) => Date.parse(`${iso}T00:00:00Z`);
 
 // Semestres encerrados (aulas sem feriados + orientação de TCC + oficinas):
 //   2024/1  358h20
@@ -33,55 +35,81 @@ const h = (horas, minutos = 0) => horas * 60 + minutos;
 export const MINUTOS_ENCERRADOS =
   h(358, 20) + h(333, 20) + h(481, 40) + h(493, 20) + h(496, 40); // 2163h20
 
-// 2º semestre de 2026: 20 semanas a partir de 3/8 (segunda), até 18/12
-export const SEMESTRE_ATUAL = { inicio: "2026-08-03", semanas: 20 };
-export const ULTIMO_DIA = "2026-12-22"; // término das aulas no calendário
+// Semestres somados dia a dia, de "inicio" a "fim" (aulas e oficinas).
+// "chave" é a mesma de AULAS_POR_SEMESTRE; o término mostrado na página
+// vem do calendário da PUC.
+//   2026/2: 20 semanas a partir de 3/8, até 20/12 (término no calendário: 22/12)
+//   2027/1: de 11/2 a 14/7, o semestre letivo inteiro do calendário
+export const SEMESTRES_CONTADOS = [
+  { chave: "2026/2", inicio: "2026-08-03", fim: "2026-12-20" },
+  { chave: "2027/1", inicio: "2027-02-11", fim: "2027-07-14" },
+];
 
 // Fora da conta
 const IGNORADAS = new Set(["tcc2", "aes", "aeds1"]);
 
 // Oficinas: quanto vale cada uma por semana. Não seguem o calendário de
-// feriados (contam as 20 semanas cheias).
+// feriados (contam todas as semanas).
 const OFICINAS = { spring: h(2), devlabs: h(2), oficina_diw: h(1, 40) };
 
-const ITENS = AULAS.filter((aula) => !IGNORADAS.has(aula.disciplina)).map((aula) => {
-  const inicio = minutosDe(aula.inicio);
-  const fim = minutosDe(aula.fim);
-  const oficina = aula.disciplina in OFICINAS;
-  return { dia: aula.dia, inicio, fim, oficina, vale: oficina ? OFICINAS[aula.disciplina] : fim - inicio };
+const itensDe = (aulas = []) =>
+  aulas
+    .filter((aula) => !IGNORADAS.has(aula.disciplina))
+    .map((aula) => {
+      const inicio = minutosDe(aula.inicio);
+      const fim = minutosDe(aula.fim);
+      const oficina = aula.disciplina in OFICINAS;
+      return { dia: aula.dia, inicio, fim, oficina, vale: oficina ? OFICINAS[aula.disciplina] : fim - inicio };
+    });
+
+const SEMESTRES_DA_CONTA = SEMESTRES_CONTADOS.map((s) => {
+  const calendario = SEMESTRES.find((c) => chaveDoSemestre(c) === s.chave);
+  return {
+    ...s,
+    inicioMs: msDe(s.inicio),
+    fimMs: msDe(s.fim),
+    ultimoDia: calendario?.fim ?? s.fim,
+    itens: itensDe(AULAS_POR_SEMESTRE[s.chave]),
+  };
 });
 
 // Minutos dados numa data até "ateMinuto" do dia (1440 = o dia inteiro)
-function minutosNaData(diaMs, ateMinuto) {
+function minutosNaData(itens, diaMs, ateMinuto) {
   const diaSemana = new Date(diaMs).getUTCDay();
   const feriado = Boolean(diaEspecialEm(isoDoDia(diaMs)));
-  return ITENS.reduce((total, item) => {
+  return itens.reduce((total, item) => {
     if (item.dia !== diaSemana || (feriado && !item.oficina)) return total;
     const feito = Math.min(Math.max((ateMinuto - item.inicio) / (item.fim - item.inicio), 0), 1);
     return total + item.vale * feito;
   }, 0);
 }
 
-// Minutos do semestre atual dados até "agora" (agoraEmBH)
-export function minutosDoSemestre(agora) {
-  const inicioMs = Date.parse(`${SEMESTRE_ATUAL.inicio}T00:00:00Z`);
-  const fimMs = inicioMs + (SEMESTRE_ATUAL.semanas * 7 - 1) * DIA_MS;
+// Minutos de um semestre dados até "agora" (agoraEmBH)
+function minutosDoSemestre({ inicioMs, fimMs, itens }, agora) {
   let total = 0;
   for (let diaMs = inicioMs; diaMs <= Math.min(agora.diaMs, fimMs); diaMs += DIA_MS) {
-    total += minutosNaData(diaMs, diaMs < agora.diaMs ? 1440 : agora.minutos);
+    total += minutosNaData(itens, diaMs, diaMs < agora.diaMs ? 1440 : agora.minutos);
   }
-  return Math.floor(total);
+  return total;
 }
 
 // Total lecionado na PUC até agora, em minutos
 export const minutosLecionados = (agora = agoraEmBH()) =>
-  MINUTOS_ENCERRADOS + minutosDoSemestre(agora);
+  MINUTOS_ENCERRADOS +
+  Math.floor(SEMESTRES_DA_CONTA.reduce((total, s) => total + minutosDoSemestre(s, agora), 0));
 
-// Total quando o semestre acabar (2711h40min)
-export const MINUTOS_TOTAL_SEMESTRE = minutosLecionados({
-  diaMs: Date.parse(`${ULTIMO_DIA}T00:00:00Z`),
-  minutos: 1440,
-});
+// Total quando o semestre de agora acabar: { minutos, ultimoDia }. Vale o
+// primeiro semestre contado cujo término ainda não passou (nas férias, o
+// próximo); depois do último, o último.
+export function totalAteFimDoSemestre(agora = agoraEmBH()) {
+  const hoje = isoDoDia(agora.diaMs);
+  const semestre =
+    SEMESTRES_DA_CONTA.find((s) => s.ultimoDia >= hoje) ?? SEMESTRES_DA_CONTA.at(-1);
+  return {
+    ultimoDia: semestre.ultimoDia,
+    minutos: minutosLecionados({ diaMs: msDe(semestre.ultimoDia), minutos: 1440 }),
+  };
+}
 
 // 162700 → "2.711h40min" (pt-BR) ou "2,711h40min" (en)
 export function formatarTotal(minutos, idioma = "pt-BR") {

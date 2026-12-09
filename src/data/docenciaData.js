@@ -60,14 +60,17 @@ const REDES = "redes_de_computadores";
 const ARQUITETURA = "arquitetura_de_software";
 const WEB = "desenvolvimento_web";
 
-export const disciplinas = [
+// Todas as disciplinas, inclusive semestres já planejados que ainda não
+// começaram (como 2027.1 em dezembro de 2026). O que vai para o site é a
+// lista "disciplinas", mais abaixo, sem os semestres futuros.
+const TODAS_AS_DISCIPLINAS = [
   /* ---------- PUC Minas ---------- */
   {
     id: "desenvolvimento_de_interfaces_web",
     nome: "Desenvolvimento de Interfaces Web",
     instituicao: "puc",
     cursos: [CC],
-    semestres: semestres("2026.2"),
+    semestres: semestres("2026.2", "2027.1"),
     repo: "desenvolvimento-de-interfaces-web",
   },
   {
@@ -155,7 +158,7 @@ export const disciplinas = [
     nome: "Desenvolvimento e Integração de Aplicações Web",
     instituicao: "puc",
     cursos: [ES],
-    semestres: semestres("2026.2"),
+    semestres: semestres("2026.2", "2027.1"),
     repo: "desenvolvimento-e-integracao-de-aplicacoes-web",
   },
   {
@@ -305,6 +308,26 @@ export const disciplinas = [
     semestres: semestres("2018.2"),
   },
 ];
+
+// Semestre de hoje, "AAAA.S" (1 = jan–jun, 2 = jul–dez), o mesmo critério
+// da página "sobre"
+const indiceDo = (s) => {
+  const [ano, sem] = s.split(".").map(Number);
+  return ano * 2 + (sem - 1);
+};
+const SEMESTRE_DE_HOJE = (() => {
+  const data = new Date();
+  return `${data.getFullYear()}.${data.getMonth() < 6 ? 1 : 2}`;
+})();
+const jaComecou = (s) => indiceDo(s) <= indiceDo(SEMESTRE_DE_HOJE);
+
+// Disciplinas que o site mostra: um semestre planejado só entra quando
+// chega (2027.1 aparece sozinho em janeiro de 2027), assim as contagens do
+// "lattes --docencia" e as "disciplinas agora" da página "sobre" não
+// contam um semestre que ainda não foi dado.
+export const disciplinas = TODAS_AS_DISCIPLINAS.map((d) =>
+  d.semestres ? { ...d, semestres: d.semestres.filter(jaComecou) } : d
+).filter((d) => !d.semestres || d.semestres.length > 0);
 
 // Cargos em cada instituição, como no LinkedIn. Só a Trybe tem: depois dos
 // 8 meses lecionando, passei para cargos de coordenação e liderança, até

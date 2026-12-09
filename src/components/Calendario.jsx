@@ -2,12 +2,14 @@ import React, { useEffect, useRef, useState } from "react";
 import useCommandAtTop from "../terminal/useCommandAtTop";
 import { useTranslation } from "react-i18next";
 import SkinsFooter from "./SkinsFooter";
-import { AULAS, CAMPI, DISCIPLINAS } from "../data/horarioData";
+import { CAMPI, DISCIPLINAS } from "../data/horarioData";
 import { SKINS } from "../data/calSkins";
 import { diaEspecialEm } from "../data/feriados";
 import {
   agoraEmBH,
+  aulasDeReferencia,
   aulasNaData,
+  chaveDoSemestre,
   faixasDeHorario,
   formatarDuracao,
   formatarHoras,
@@ -17,6 +19,7 @@ import {
   resumoDaSemana,
   segundaDaSemana,
   semestreAtual,
+  semestreDeReferencia,
   somarDias,
   statusDaAula,
 } from "../lib/horario";
@@ -201,7 +204,7 @@ function CalMes({ agora }) {
     formatarData(Date.parse(`${iso}T00:00:00Z`), lng, { day: "numeric", month: "short" });
   const proxima = proximaAula(agora);
   const aulasHoje = aulasNaData(agora.diaMs);
-  const resumo = resumoDaSemana();
+  const resumo = resumoDaSemana(aulasDeReferencia(agora.diaMs));
 
   return (
     <div className="cal-mes">
@@ -311,7 +314,10 @@ function CalSemana({ agora }) {
   const lng = i18n.language;
   const segunda = segundaDaSemana(agora);
   const nomesDias = t("cal.dias_semana", { returnObjects: true });
-  const faixas = faixasDeHorario();
+  // Grade do semestre da semana mostrada (nas férias, a do próximo)
+  const aulasGrade = aulasDeReferencia(segunda);
+  const semestreGrade = semestreDeReferencia(segunda);
+  const faixas = faixasDeHorario(aulasGrade);
 
   const colunas = [1, 2, 3, 4, 5].map((diaSemana, i) => {
     const diaMs = somarDias(segunda, i);
@@ -319,7 +325,7 @@ function CalSemana({ agora }) {
       diaSemana,
       diaMs,
       especial: diaEspecialEm(isoDoDia(diaMs)),
-      letivo: aulasNaData(diaMs).length > 0 || !AULAS.some((a) => a.dia === diaSemana),
+      letivo: aulasNaData(diaMs).length > 0 || !aulasGrade.some((a) => a.dia === diaSemana),
       hoje: diaMs === agora.diaMs,
     };
   });
@@ -333,13 +339,13 @@ function CalSemana({ agora }) {
   const especiais = colunas.filter((c) => c.especial);
 
   // Lista de turmas embaixo da grade: dia, horário, código e local
-  const turmas = [...AULAS].sort(
+  const turmas = [...aulasGrade].sort(
     (a, b) => a.dia - b.dia || minutosDe(a.inicio) - minutosDe(b.inicio)
   );
 
   // Disciplinas que aparecem na grade, para o glossário das siglas
   const disciplinas = Object.keys(DISCIPLINAS).filter((d) =>
-    AULAS.some((a) => a.disciplina === d)
+    aulasGrade.some((a) => a.disciplina === d)
   );
 
   return (
@@ -386,7 +392,7 @@ function CalSemana({ agora }) {
                   <span className="cal-hora-fim">{faixa.fim}</span>
                 </th>
                 {colunas.map((c) => {
-                  const aula = AULAS.find(
+                  const aula = aulasGrade.find(
                     (a) => a.dia === c.diaSemana && a.inicio === faixa.inicio && a.fim === faixa.fim
                   );
                   if (!aula) {
@@ -421,7 +427,15 @@ function CalSemana({ agora }) {
 
       <Legenda />
 
-      <p className="cal-turmas-titulo">{t("cal.turmas")}</p>
+      <p className="cal-turmas-titulo">
+        {t("cal.turmas")}
+        {semestreGrade && (
+          <>
+            <span className="cal-sep"> · </span>
+            {chaveDoSemestre(semestreGrade)}
+          </>
+        )}
+      </p>
       <ul className="cal-turmas">
         <li className="cal-turma cal-turma--cabecalho" aria-hidden="true">
           <span>{t("cal.colunas.quando")}</span>

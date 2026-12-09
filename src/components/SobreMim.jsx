@@ -30,7 +30,7 @@ import { TbCake, TbCertificate, TbZodiacSagittarius } from "react-icons/tb";
 import useCommandAtTop from "../terminal/useCommandAtTop";
 import { GITHUB } from "../data/docenciaData";
 import { INSTITUICOES, ITENS, PRIMEIRO_ANO, corStyle, useDocencia } from "../lib/docencia";
-import { MINUTOS_TOTAL_SEMESTRE, formatarTotal, minutosLecionados } from "../lib/horasPuc";
+import { formatarTotal, minutosLecionados, totalAteFimDoSemestre } from "../lib/horasPuc";
 import {
   AES,
   BANCAS,
@@ -247,6 +247,14 @@ function HorasPuc() {
     return () => clearInterval(id);
   }, []);
   const idioma = i18n.language.startsWith("en") ? "en-US" : "pt-BR";
+  // Total previsto até o fim do semestre de agora (nas férias, do próximo)
+  const fimDoSemestre = totalAteFimDoSemestre();
+  const dataFim = new Intl.DateTimeFormat(idioma, {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(Date.parse(`${fimDoSemestre.ultimoDia}T00:00:00Z`));
 
   return (
     <li className="sobre-kpi sobre-kpi-horas" style={serie("--icon-mail-puc")}>
@@ -257,7 +265,10 @@ function HorasPuc() {
         {t("sobre.kpi.horas_rotulo")}
       </span>
       <span className="sobre-kpi-detalhe">
-        {t("sobre.kpi.horas_detalhe", { total: formatarTotal(MINUTOS_TOTAL_SEMESTRE, idioma) })}
+        {t("sobre.kpi.horas_detalhe", {
+          total: formatarTotal(fimDoSemestre.minutos, idioma),
+          data: dataFim,
+        })}
       </span>
     </li>
   );

@@ -5,7 +5,7 @@
 // Datas de calendário são tratadas como meia-noite UTC ("dia" puro, sem
 // hora), assim somar dias nunca esbarra em horário de verão.
 
-import { AULAS, FUSO_HORARIO } from "../data/horarioData";
+import { AULAS_POR_SEMESTRE, FUSO_HORARIO } from "../data/horarioData";
 import { diaEspecialEm, ehLetivo, SEMESTRES } from "../data/feriados";
 
 const DIA_MS = 24 * 60 * 60 * 1000;
@@ -43,18 +43,51 @@ export function agoraEmBH(data = new Date()) {
   };
 }
 
-// Aulas de um dia da semana, em ordem de início
-export const aulasDoDiaSemana = (diaSemana) =>
-  AULAS.filter((aula) => aula.dia === diaSemana).sort(
-    (a, b) => minutosDe(a.inicio) - minutosDe(b.inicio)
+// ---------------------------------------------------------------------
+// Qual grade vale em cada data (AULAS_POR_SEMESTRE, chave "AAAA/S")
+// ---------------------------------------------------------------------
+export const chaveDoSemestre = ({ ano, numero }) => `${ano}/${numero}`;
+
+const CHAVES_COM_AULAS = Object.keys(AULAS_POR_SEMESTRE).sort();
+const temAulas = (s) => chaveDoSemestre(s) in AULAS_POR_SEMESTRE;
+
+// Semestre letivo que contém a data ISO (ou undefined)
+export const semestreDaData = (iso) => SEMESTRES.find((s) => iso >= s.inicio && iso <= s.fim);
+
+// Semestre cuja grade vale numa data: o semestre em andamento; nas férias,
+// o próximo que já tem aulas cadastradas (ou, se nenhum tiver, o último
+// que teve). null se nenhum semestre do calendário tiver aulas.
+export function semestreDeReferencia(diaMs) {
+  const iso = isoDoDia(diaMs);
+  const atual = semestreDaData(iso);
+  if (atual) return atual;
+  return (
+    SEMESTRES.find((s) => s.inicio > iso && temAulas(s)) ??
+    SEMESTRES.filter((s) => s.fim < iso && temAulas(s)).pop() ??
+    null
   );
+}
+
+// Aulas (da semana-modelo) que valem numa data. Sem calendário da PUC
+// nenhum cadastrado, vale a última grade.
+export function aulasDeReferencia(diaMs) {
+  if (!SEMESTRES.length) return AULAS_POR_SEMESTRE[CHAVES_COM_AULAS.at(-1)] ?? [];
+  const semestre = semestreDeReferencia(diaMs);
+  return (semestre && AULAS_POR_SEMESTRE[chaveDoSemestre(semestre)]) ?? [];
+}
+
+// Aulas de um dia da semana, em ordem de início
+export const aulasDoDiaSemana = (diaSemana, aulas) =>
+  aulas
+    .filter((aula) => aula.dia === diaSemana)
+    .sort((a, b) => minutosDe(a.inicio) - minutosDe(b.inicio));
 
 // Aulas que de fato acontecem numa data: feriado, recesso e dias fora do
-// semestre letivo não têm aula
+// semestre letivo não têm aula; dentro do semestre, vale a grade dele
 export function aulasNaData(diaMs) {
   const iso = isoDoDia(diaMs);
   if (diaEspecialEm(iso) || !ehLetivo(iso)) return [];
-  return aulasDoDiaSemana(new Date(diaMs).getUTCDay());
+  return aulasDoDiaSemana(new Date(diaMs).getUTCDay(), aulasDeReferencia(diaMs));
 }
 
 // "passada", "atual" ou "futura", comparando com o agora (mesmo dia)
@@ -108,18 +141,18 @@ export function segundaDaSemana(agora) {
 export const somarDias = (diaMs, dias) => diaMs + dias * DIA_MS;
 
 // Faixas de horário distintas (linhas da grade), em ordem
-export function faixasDeHorario() {
+export function faixasDeHorario(aulas) {
   const faixas = new Map();
-  AULAS.forEach(({ inicio, fim }) => faixas.set(`${inicio}-${fim}`, { inicio, fim }));
+  aulas.forEach(({ inicio, fim }) => faixas.set(`${inicio}-${fim}`, { inicio, fim }));
   return [...faixas.values()].sort(
     (a, b) => minutosDe(a.inicio) - minutosDe(b.inicio) || minutosDe(a.fim) - minutosDe(b.fim)
   );
 }
 
 // Total da semana: quantidade de aulas e minutos em sala
-export const resumoDaSemana = () => ({
-  aulas: AULAS.length,
-  minutos: AULAS.reduce((total, a) => total + minutosDe(a.fim) - minutosDe(a.inicio), 0),
+export const resumoDaSemana = (aulas) => ({
+  aulas: aulas.length,
+  minutos: aulas.reduce((total, a) => total + minutosDe(a.fim) - minutosDe(a.inicio), 0),
 });
 
 // Total em horas, sem virar dias: 2060 → "34h20"
