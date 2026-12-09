@@ -1,4 +1,4 @@
-// Gerado por "npm run canvas" (scripts/canvas.mjs) em 2026-12-06.
+// Gerado por "npm run canvas" (scripts/canvas.mjs) em 2026-12-09.
 // Não edite à mão: rode o script de novo. Ajustes de cursos ficam em
 // src/data/canvasCursos.js.
 //
@@ -12,7 +12,7 @@ export const canvasInfo = {
   semestre: "2026-2",
   inicio: "2026-08-03",
   fim: "2026-12-22",
-  geradoEm: "2026-12-06T11:36-03:00",
+  geradoEm: "2026-12-09T16:59-03:00",
   alunos: 320,
 };
 
@@ -29,7 +29,7 @@ export const cursos = [
     sga: "8148.1.01",
     curso: "ES",
     alunos: 14,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "290578",
@@ -43,7 +43,7 @@ export const cursos = [
     sga: "8148.1.02",
     curso: "ES",
     alunos: 24,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "292796",
@@ -57,7 +57,7 @@ export const cursos = [
     sga: "8218.1.01",
     curso: "ES",
     alunos: 18,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "292797",
@@ -71,7 +71,7 @@ export const cursos = [
     sga: "8218.1.02",
     curso: "ES",
     alunos: 21,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "290646",
@@ -85,7 +85,7 @@ export const cursos = [
     sga: "8218.1.03",
     curso: "ES",
     alunos: 13,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "291440",
@@ -99,20 +99,7 @@ export const cursos = [
     sga: "6162.1.01",
     curso: "CC",
     alunos: 22,
-    atualizadoEm: "2026-12-06T11:36-03:00",
-  },
-  {
-    id: "289123",
-    nome: "Trabalho Interdisciplinar II: Front-End - Ciência da Computação - Campus Coração Eucarístico - PMG - Tarde - 2026/2",
-    codigo: "(6288101) Trabalho Interdisciplinar II: Front-End",
-    url: "https://pucminas.instructure.com/courses/289123",
-    disciplina: "ti2",
-    campus: "coreu",
-    turno: "tarde",
-    sga: "6288.1.01",
-    curso: "CC",
-    alunos: 14,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "291775",
@@ -125,7 +112,20 @@ export const cursos = [
     sga: "6288.1.00",
     curso: "CC",
     alunos: 14,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
+  },
+  {
+    id: "289123",
+    nome: "Trabalho Interdisciplinar II: Front-End - Ciência da Computação - Campus Coração Eucarístico - PMG - Tarde - 2026/2",
+    codigo: "(6288101) Trabalho Interdisciplinar II: Front-End",
+    url: "https://pucminas.instructure.com/courses/289123",
+    disciplina: "ti2",
+    campus: "coreu",
+    turno: "tarde",
+    sga: "6288.1.01",
+    curso: "CC",
+    alunos: 14,
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "292128",
@@ -138,7 +138,7 @@ export const cursos = [
     sga: "6904.1.00",
     curso: "ES",
     alunos: 46,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "292394",
@@ -152,7 +152,7 @@ export const cursos = [
     sga: "7546.1.02",
     curso: "ES",
     alunos: 8,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "292406",
@@ -166,7 +166,7 @@ export const cursos = [
     sga: "7555.1.01",
     curso: "ES",
     alunos: 22,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "290129",
@@ -180,7 +180,7 @@ export const cursos = [
     sga: "7555.1.02",
     curso: "ES",
     alunos: 22,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "287597",
@@ -194,7 +194,7 @@ export const cursos = [
     sga: "4347.1.03",
     curso: "CC",
     alunos: 11,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "286959",
@@ -207,7 +207,7 @@ export const cursos = [
     sga: "4354.1.03",
     curso: "CC",
     alunos: 11,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "286958",
@@ -220,7 +220,7 @@ export const cursos = [
     sga: "4354.1.00",
     curso: "CC",
     alunos: 49,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
   {
     id: "283169",
@@ -233,7 +233,7 @@ export const cursos = [
     sga: "0492.1.00",
     curso: "ES",
     alunos: 47,
-    atualizadoEm: "2026-12-06T11:36-03:00",
+    atualizadoEm: "2026-12-09T16:59-03:00",
   },
 ];
 
@@ -1930,7 +1930,7 @@ export const tarefas = [
     fecha: "2026-12-04T23:59-03:00",
     pontos: 15,
     tipo: "online",
-    entregas: { alunos: 11, noPrazo: 8, atrasadas: 0, faltando: 3, dispensados: 0, corrigidas: 0, aCorrigir: 8 },
+    entregas: { alunos: 11, noPrazo: 8, atrasadas: 0, faltando: 3, dispensados: 0, corrigidas: 8, aCorrigir: 0 },
   },
   {
     id: "1434351",
@@ -1938,11 +1938,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/292753/assignments/1434351",
     prazo: "2026-12-07T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-07T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 14, noPrazo: 1, atrasadas: 0, faltando: 13, dispensados: 0, corrigidas: 0, aCorrigir: 1 },
+    entregas: { alunos: 14, noPrazo: 3, atrasadas: 0, faltando: 11, dispensados: 0, corrigidas: 3, aCorrigir: 0 },
   },
   {
     id: "1434413",
@@ -1950,11 +1949,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/292406/assignments/1434413",
     prazo: "2026-12-07T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-07T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 22, noPrazo: 4, atrasadas: 0, faltando: 18, dispensados: 0, corrigidas: 0, aCorrigir: 4 },
+    entregas: { alunos: 22, noPrazo: 9, atrasadas: 0, faltando: 13, dispensados: 0, corrigidas: 9, aCorrigir: 0 },
   },
   {
     id: "1434391",
@@ -1962,11 +1960,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/292796/assignments/1434391",
     prazo: "2026-12-08T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-08T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 18, noPrazo: 2, atrasadas: 0, faltando: 16, dispensados: 0, corrigidas: 0, aCorrigir: 2 },
+    entregas: { alunos: 18, noPrazo: 9, atrasadas: 0, faltando: 9, dispensados: 0, corrigidas: 9, aCorrigir: 0 },
   },
   {
     id: "1434425",
@@ -1974,11 +1971,10 @@ export const tarefas = [
     nome: "LABORATÓRIO 3",
     url: "https://pucminas.instructure.com/courses/290646/assignments/1434425",
     prazo: "2026-12-08T23:59-03:00",
-    abre: "2026-09-01T00:00-03:00",
     fecha: "2026-12-08T23:59-03:00",
     pontos: 5,
     tipo: "online",
-    entregas: { alunos: 13, noPrazo: 2, atrasadas: 0, faltando: 11, dispensados: 0, corrigidas: 0, aCorrigir: 2 },
+    entregas: { alunos: 13, noPrazo: 9, atrasadas: 0, faltando: 4, dispensados: 0, corrigidas: 9, aCorrigir: 0 },
   },
   {
     id: "1486199",
@@ -2291,26 +2287,6 @@ export const tarefas = [
     entregas: { alunos: 22, noPrazo: 0, atrasadas: 0, faltando: 22, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
   },
   {
-    id: "1450172",
-    curso: "289123",
-    nome: "Planejamento, organização e estratégias de estudo [Avaliação]",
-    url: "https://pucminas.instructure.com/courses/289123/assignments/1450172",
-    prazo: null,
-    pontos: 0,
-    tipo: "quiz",
-    entregas: { alunos: 14, noPrazo: 0, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
-  },
-  {
-    id: "1450068",
-    curso: "289123",
-    nome: "Programação em Python [Avaliação]",
-    url: "https://pucminas.instructure.com/courses/289123/assignments/1450068",
-    prazo: null,
-    pontos: 0,
-    tipo: "quiz",
-    entregas: { alunos: 14, noPrazo: 0, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
-  },
-  {
     id: "1418075",
     curso: "291775",
     nome: "Avaliação de Desempenho Acadêmico (ADA)",
@@ -2335,6 +2311,26 @@ export const tarefas = [
     curso: "291775",
     nome: "Programação em Python [Avaliação]",
     url: "https://pucminas.instructure.com/courses/291775/assignments/1450066",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 14, noPrazo: 0, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1450172",
+    curso: "289123",
+    nome: "Planejamento, organização e estratégias de estudo [Avaliação]",
+    url: "https://pucminas.instructure.com/courses/289123/assignments/1450172",
+    prazo: null,
+    pontos: 0,
+    tipo: "quiz",
+    entregas: { alunos: 14, noPrazo: 0, atrasadas: 0, faltando: 14, dispensados: 0, corrigidas: 0, aCorrigir: 0 },
+  },
+  {
+    id: "1450068",
+    curso: "289123",
+    nome: "Programação em Python [Avaliação]",
+    url: "https://pucminas.instructure.com/courses/289123/assignments/1450068",
     prazo: null,
     pontos: 0,
     tipo: "quiz",
