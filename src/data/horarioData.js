@@ -58,7 +58,10 @@ export const AULAS_POR_SEMESTRE = {
       codigo: "8148.1.01",
       local: { predio: 34, andar: 2, espaco: "Laboratório de Informática 04", sala: "210" },
     },
-    { dia: 1, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "spring" },
+    {
+      dia: 1, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "spring",
+      local: { online: "Teams" },
+    },
     {
       dia: 1, inicio: "17:10", fim: "18:50", campus: "lourdes", disciplina: "ti5",
       codigo: "0492.1.03",
@@ -103,7 +106,10 @@ export const AULAS_POR_SEMESTRE = {
       codigo: "7546.1.02",
       local: { ...FERNANDA, andar: 14, espaco: "Laboratório de Informática C", sala: "1403" },
     },
-    { dia: 3, inicio: "15:00", fim: "17:00", campus: "oficinas", disciplina: "devlabs" },
+    {
+      dia: 3, inicio: "15:00", fim: "17:00", campus: "oficinas", disciplina: "devlabs",
+      local: { online: "Teams" },
+    },
     {
       dia: 3, inicio: "17:10", fim: "18:50", campus: "lourdes", disciplina: "diaw", turma: "G2",
       codigo: "7555.1.02",
@@ -143,7 +149,10 @@ export const AULAS_POR_SEMESTRE = {
       dia: 5, inicio: "13:30", fim: "15:10", campus: "lourdes", disciplina: "oficina_diw", curso: "CC",
       local: { ...FERNANDA, andar: 13, espaco: "Laboratório", sala: "1301" },
     },
-    { dia: 5, inicio: "17:00", fim: "18:00", campus: "oficinas", disciplina: "aeds1" },
+    {
+      dia: 5, inicio: "17:00", fim: "18:00", campus: "oficinas", disciplina: "aeds1",
+      local: { online: "Teams" },
+    },
   ],
 
   // -------------------------------------------------------------------
@@ -152,7 +161,10 @@ export const AULAS_POR_SEMESTRE = {
   "2027/1": [
     // Segunda
     { dia: 1, inicio: "07:00", fim: "08:40", campus: "coreu", disciplina: "diaw", turma: "G2" },
-    { dia: 1, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "spring" },
+    {
+      dia: 1, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "spring",
+      local: { online: "Teams" },
+    },
     { dia: 1, inicio: "20:50", fim: "22:30", campus: "lourdes", disciplina: "diaw", turma: "G1" },
 
     // Terça
@@ -167,7 +179,10 @@ export const AULAS_POR_SEMESTRE = {
 
     // Quarta
     { dia: 3, inicio: "10:40", fim: "12:20", campus: "coreu", disciplina: "diaw", turma: "G3" },
-    { dia: 3, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "devlabs" },
+    {
+      dia: 3, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "devlabs",
+      local: { online: "Teams" },
+    },
     { dia: 3, inicio: "20:50", fim: "22:30", campus: "lourdes", disciplina: "diaw", turma: "G2" },
 
     // Quinta
@@ -180,7 +195,10 @@ export const AULAS_POR_SEMESTRE = {
     { dia: 5, inicio: "08:50", fim: "10:30", campus: "coreu", disciplina: "diw", turma: "G2", curso: "CC" },
     { dia: 5, inicio: "10:40", fim: "12:20", campus: "coreu", disciplina: "diw", turma: "G1", curso: "CC" },
     { dia: 5, inicio: "13:30", fim: "15:10", campus: "lourdes", disciplina: "oficina_diw", curso: "CC" },
-    { dia: 5, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "aeds1" },
+    {
+      dia: 5, inicio: "15:20", fim: "17:00", campus: "oficinas", disciplina: "aeds1",
+      local: { online: "Teams" },
+    },
     { dia: 5, inicio: "19:00", fim: "20:40", campus: "lourdes", disciplina: "diaw", turma: "G3" },
   ],
 };

@@ -49,10 +49,14 @@ function preencherTerminal(comando) {
 const siglaDa = (aula) =>
   [DISCIPLINAS[aula.disciplina]?.sigla ?? aula.disciplina, aula.turma].filter(Boolean).join(" ");
 
+// Oficinas e reuniões da AES são sempre online, pelo Microsoft Teams
+const CAMPI_ONLINE = new Set(["oficinas", "teams"]);
+
 // "Prédio 34, sala 210", "online (Teams)" ou, sem sala cadastrada, o campus
 function localDa(t, aula) {
   const { local } = aula;
   if (local?.online) return t("status.local.online", { plataforma: local.online });
+  if (CAMPI_ONLINE.has(aula.campus)) return t("status.local.online", { plataforma: "Teams" });
   if (local) return t("status.local.sala", { predio: local.predio, sala: local.sala });
   return t("status.local.campus", { campus: t(`cal.campi.${aula.campus}`) });
 }
