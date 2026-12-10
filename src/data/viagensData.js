@@ -42,6 +42,7 @@ export const CIDADES = [
   // Europa
   { id: "paris", pais: "FR", lat: 48.8566, lon: 2.3522 },
   { id: "estrasburgo", pais: "FR", lat: 48.5734, lon: 7.7521 },
+  { id: "marne_la_vallee", pais: "FR", lat: 48.8417, lon: 2.7833 },
   { id: "berlim", pais: "DE", lat: 52.52, lon: 13.405 },
   { id: "roma", pais: "IT", lat: 41.9028, lon: 12.4964 },
   { id: "milao", pais: "IT", lat: 45.4642, lon: 9.19 },
@@ -55,6 +56,7 @@ export const CIDADES = [
   { id: "interlaken", pais: "CH", lat: 46.6863, lon: 7.8632 },
   { id: "zermatt", pais: "CH", lat: 46.0207, lon: 7.7491 },
   { id: "lugano", pais: "CH", lat: 46.0037, lon: 8.9511 },
+  { id: "kloten", pais: "CH", lat: 47.4515, lon: 8.5849 },
   { id: "amsterda", pais: "NL", lat: 52.3676, lon: 4.9041 },
   { id: "vaticano", pais: "VA", lat: 41.9029, lon: 12.4534 },
 
