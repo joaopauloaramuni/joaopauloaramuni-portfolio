@@ -57,6 +57,7 @@ export const CIDADES = [
   { id: "zermatt", pais: "CH", lat: 46.0207, lon: 7.7491 },
   { id: "lugano", pais: "CH", lat: 46.0037, lon: 8.9511 },
   { id: "kloten", pais: "CH", lat: 47.4515, lon: 8.5849 },
+  { id: "pontresina", pais: "CH", lat: 46.4956, lon: 9.9013 },
   { id: "amsterda", pais: "NL", lat: 52.3676, lon: 4.9041 },
   { id: "vaticano", pais: "VA", lat: 41.9029, lon: 12.4534 },
 
