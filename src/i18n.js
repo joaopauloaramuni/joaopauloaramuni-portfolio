@@ -2128,6 +2128,15 @@ const resources = {
         titulo: "Recommendations",
         nenhum: "No recommendations yet",
 
+        rec81_local:
+          "Software Engineering - PUC Minas",
+
+        rec81_relationship:
+          "On December 12, 2026, Vitor was João Paulo's client",
+
+        rec81_recommendation:
+          "I had the opportunity to be a student of João Paulo Aramuni at PUC, and it was an honor to learn so much from him. When I was taking his classes, I was unmotivated and somewhat frustrated by some events in my career and by the state of the IT field. Through his classes and guidance, however, my view of the field and of my own situation in the job market changed significantly. Aramuni is one of those people who make you want to keep learning and discovering more. He is always developing a new project, bringing news from the field and experimenting with new technologies. Talking with him is an enriching experience; it's like learning from an endless source of knowledge. João Paulo was one of the most important professors in my education. His impact went beyond transforming me as a student; it also contributed significantly to my development as a professional. I recommend João Paulo Aramuni with great confidence, for technical roles as well as academic and teaching positions. Finally, I believe no recommendation could fully express my gratitude and admiration for him. His impact on my path goes far beyond what these words can convey.",
+        
         rec80_local:
           "Software Engineering - PUC Minas",
         
@@ -5113,6 +5122,15 @@ const resources = {
         titulo: "Recomendações",
         nenhum: "Nenhuma recomendação cadastrada ainda.",
         
+        rec81_local:
+          "Engenharia de Software - PUC Minas",
+        
+        rec81_relationship:
+          "Em 12 de dezembro de 2026, Vitor foi cliente de João Paulo",
+
+        rec81_recommendation:
+          "Tive a oportunidade de ser aluno de João Paulo Aramuni na PUC e tive a honra de aprender muito com ele. Durante o período em que tive aulas com João Paulo, eu estava desmotivado e um pouco frustrado com alguns acontecimentos da minha carreira e com o cenário da área de TI. No entanto, por meio de suas aulas e orientações, minha perspectiva sobre a área e sobre minha própria situação no mercado de trabalho mudou significativamente. Aramuni é uma daquelas pessoas que despertam em você a vontade de aprender e conhecer cada vez mais. Está sempre desenvolvendo um novo projeto, trazendo novidades da área e experimentando novas tecnologias. Conversar com ele é uma experiência enriquecedora, pois é como aprender de uma fonte inesgotável de conhecimento. João Paulo foi um dos professores mais importantes da minha formação. Seu impacto não se limitou a me transformar como aluno, mas também contribuiu significativamente para o meu desenvolvimento como profissional. Recomendo João Paulo Aramuni com muita confiança, tanto para posições técnicas quanto para posições acadêmicas e de docência. Por fim, acredito que nenhuma recomendação seria suficiente para expressar toda a minha gratidão e admiração por ele. Seu impacto na minha trajetória vai muito além do que estas palavras conseguem transmitir.",
+
         rec80_local:
           "Engenharia de Software - PUC Minas",
         
