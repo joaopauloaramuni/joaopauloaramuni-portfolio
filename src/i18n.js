@@ -2128,6 +2128,15 @@ const resources = {
         titulo: "Recommendations",
         nenhum: "No recommendations yet",
 
+        rec80_local:
+          "Software Engineering - PUC Minas",
+        
+        rec80_relationship:
+          "December 11, 2026, Davi was João Paulo's client",
+
+        rec80_recommendation:
+          "It was great having classes with Professor Aramuni! Besides explaining the content very clearly, he is a proactive professional who runs workshops on a variety of Software Engineering topics. He is also always helpful and willing to support students day to day, especially while they work on their projects. A professor who truly contributes to students' professional development!",
+        
         rec79_local:
           "Software Engineering - PUC Minas",
         
@@ -5104,6 +5113,15 @@ const resources = {
         titulo: "Recomendações",
         nenhum: "Nenhuma recomendação cadastrada ainda.",
         
+        rec80_local:
+          "Engenharia de Software - PUC Minas",
+        
+        rec80_relationship:
+          "Em 11 de dezembro de 2026, Davi foi cliente de João Paulo",
+
+        rec80_recommendation:
+          "Foi muito bom ter aulas com o professor Aramuni! Além de explicar os conteúdos com muita clareza, é um profissional proativo, que promove oficinas sobre diversos temas relacionados à Eng. de Software. Também está sempre solícito e disposto a ajudar os alunos no dia a dia, especialmente durante o desenvolvimento dos trabalhos. Um professor que realmente contribui para a formação profissional dos estudantes!",
+
         rec79_local:
           "Engenharia de Software - PUC Minas",
         
